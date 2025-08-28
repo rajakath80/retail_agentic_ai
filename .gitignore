@@ -1,0 +1,116 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+*.egg-info/
+.eggs/
+
+# Environments
+.env
+.venv/
+env/
+venv/
+venv_linux/
+venv_mac/
+venv_windows/
+# If you use Poetry for dependency management
+.venv-poetry/
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+*.egg
+*.whl
+
+# C extensions
+*.so
+
+# Unit test / coverage reports
+.pytest_cache/
+.coverage
+htmlcov/
+.nox/
+
+# Database files
+*.sqlite3
+*.db
+*.db-journal
+/data/
+
+# IDEs and editors
+.idea/                  # JetBrains IDEs (PyCharm, IntelliJ)
+.vscode/                # VS Code
+*.iml                   # IntelliJ IDEA files
+.project
+.pydevproject
+.settings/
+
+# OS-specific files
+.DS_Store               # macOS
+Thumbs.db               # Windows
+Desktop.ini             # Windows
+
+# Logs and temporary files
+*.log
+*.tmp
+tmp/
+logs/
+
+# Uploads and media (if applicable for a web backend)
+media/
+uploads/
+
+# Jupyter Notebook files (if you use them for testing or scripting)
+.ipynb_checkpoints/
+
+# MyPy
+.mypy_cache/
+
+# Pipenv
+Pipfile.lock
+
+# Poetry
+poetry.lock
+
+# Black
+.black/
+
+# Flake8
+.flake8
+
+# Bandit
+.bandit
+
+# Docker
+.dockerignore
+Dockerfile.bak
+docker-compose.yaml.bak
+
+# Terraform
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+
+# Specific to Django (if applicable)
+db.sqlite3
+/static/
+/media/
+
+# Specific to Flask (if applicable)
+instance/
+
+# PyInstaller / Nuitka (if you package for desktop)
+*.spec
+build-*/
+dist-*/
+
+.env
+.env.deploy
+env.deploy
+
+.env.svc.yaml
+
+svc.yaml

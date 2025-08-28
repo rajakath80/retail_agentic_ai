@@ -1,0 +1,17 @@
+langchain
+langgraph
+langchain-core
+langchain-community
+python-dotenv
+langchain-google-genai
+langchain-groq
+langchain-openai
+arxiv
+wikipedia
+langgraph-cli[inmem]
+supabase
+streamlit
+fastapi
+uvicorn
+pytest
+sentence_transformers
